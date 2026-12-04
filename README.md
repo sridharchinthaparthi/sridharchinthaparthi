@@ -19,7 +19,7 @@
 
 ## `whoami` — A little about me
 
-I'm **Chinthaparthi Sridhar** (also known as **Sridhar Chinthaparthi**), based in **Bengaluru, India**.
+I'm **Chinthaparthi Sridhar** , based in **Bengaluru, India**.
 
 I'm a technology trainer and hands-on builder interested in the intersection of **Python, data analytics, machine learning, and practical software products**. I enjoy breaking complex topics into clear, practical learning experiences—and turning ideas into useful projects.
 
@@ -129,22 +129,6 @@ Outside technology and training, I'm building **[Bravadian](https://bravadian.in
 Bravadian is my journey into entrepreneurship: taking an idea from identity and design to products, digital presence, customer experience and brand building.
 
 [![Visit Bravadian](https://img.shields.io/badge/BRAVADIAN-Brave%20Indian-CC0000?style=for-the-badge)](https://bravadian.in)
-
----
-
-## 📊 GitHub at a glance
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sridharchinthaparthi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sridharchinthaparthi&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sridharchinthaparthi&layout=compact&theme=tokyonight&hide_border=true)
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sridharchinthaparthi&theme=tokyo-night&hide_border=true)
-
-</div>
 
 ---
 
