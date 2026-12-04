@@ -1,141 +1,170 @@
-<h1 align="center">👋 Hi, I'm Chinthaparthi Sridhar</h1>
-<p align="center">
-  <a href="https://chinthaparthisridhar.in" target="_blank"><b>🌐 chinthaparthisridhar.in</b></a>
-</p>
+<div align="center">
 
-<h3 align="center">Data Analyst | Python & Data Science Trainer | Analytics Enthusiast</h3>
+# 👋 Hey, I'm Chinthaparthi Sridhar
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=sridharchinthaparthi&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
-</p>
+### Python & Data Analytics Trainer · Applied AI/ML Builder · Entrepreneur
 
-<p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sridharchinthaparthi&theme=onestar&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophies" /></a>
-</p>
+**I teach technology, build practical tools, explore applied AI, and build brands.**
 
----
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-0ea5a1?style=for-the-badge&logo=googlechrome&logoColor=white)](https://sridharchinthaparthi.github.io/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/sridharchinthaparthi)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/c-sridhar/)
+[![Bravadian](https://img.shields.io/badge/Bravadian-Explore%20the%20Brand-CC0000?style=for-the-badge)](https://bravadian.in)
 
-## 👨‍💼 About Me
+![Profile Views](https://komarev.com/ghpvc/?username=sridharchinthaparthi&label=PROFILE%20VIEWS&color=0e75b6&style=flat-square)
 
-I'm a data professional specializing in transforming complex datasets into strategic insights. Currently, I serve as a **Python, Data Analytics, and Data Science Trainer** at a reputed institute, where I combine hands-on industry experience with teaching to empower the next generation of data professionals.
-
-- 🔭 **Current Role:** Training professionals in Python, Data Analytics & Data Science
-- 🎓 **Specialization:** End-to-end data analysis workflows and machine learning
-- 🌱 **Learning:** Advanced Power BI and Tableau for enterprise dashboards
-- 💼 **Expertise:** Statistical Analysis, Machine Learning, Data Visualization
-- 📧 **Email:** sridhar.chinthaparthi@gmail.com
-- ⚡ **Fun Fact:** I believe data tells the best stories!
+</div>
 
 ---
 
-## 🎯 Core Competencies
+## `whoami` — A little about me
 
-```text
-📊 Statistical Analysis & Machine Learning
-📈 Data Visualization (Power BI, Tableau)
-🐍 Python Programming (Pandas, NumPy, Scikit-learn)
-🗄️ SQL Database Management & Optimization
-👨‍🏫 Training & Mentorship in Data Science
-🔍 Business Intelligence & Analytics
-```
+I'm **Chinthaparthi Sridhar** (also known as **Sridhar Chinthaparthi**), based in **Bengaluru, India**.
 
----
+I'm a technology trainer and hands-on builder interested in the intersection of **Python, data analytics, machine learning, and practical software products**. I enjoy breaking complex topics into clear, practical learning experiences—and turning ideas into useful projects.
 
-## 🛠️ Tech Stack
+- 👨‍🏫 **Training:** Python, Data Analytics, Data Science, SQL and practical programming
+- 🧠 **Applied technology:** Statistics, Machine Learning, Generative AI and LLM concepts
+- 🛠️ **Building:** Python utilities, learning resources, data projects and web-based tools
+- 🚀 **Entrepreneurship:** Founder of **[Bravadian](https://bravadian.in)**, an Indian-inspired clothing brand
+- 📍 **Based in:** Bengaluru, Karnataka, India
+- 📬 **Email:** [sridhar.chinthaparthi@gmail.com](mailto:sridhar.chinthaparthi@gmail.com)
 
-<p align="left">
-  <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  </a>
-  <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/>
-  </a>
-  <a href="https://numpy.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" alt="numpy" width="40" height="40"/>
-  </a>
-  <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/>
-  </a>
-  <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer">
-    <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/>
-  </a>
-  <a href="https://www.postgresql.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/>
-  </a>
-  <a href="https://www.linux.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/>
-  </a>
-  <a href="https://getbootstrap.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/>
-  </a>
-  <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/>
-  </a>
-  <a href="https://developer.android.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/android/android-original-wordmark.svg" alt="android" width="40" height="40"/>
-  </a>
-</p>
+> My approach: understand the concept, build something with it, explain what works, and keep improving.
 
 ---
 
-<!--## 🤝 Connect With Me
+## 🧭 What I work on
 
- <p align="left"> 
-  <a href="https://www.linkedin.com/in/chinthaparthisridhar" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-  <a href="https://kaggle.com/csridhar" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" width="40" />
-  </a>
-  <a href="https://www.hackerrank.com/sridherreddy146" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="HackerRank" height="30" width="40" />
-  </a>
-  <a href="https://instagram.com/ambivert_sree" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="Instagram" height="30" width="40" />
-  </a>
-  </p> -->
----
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sridharchinthaparthi&show_icons=true&theme=radical&locale=en&hide_border=true" alt="GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=sridharchinthaparthi&theme=dark)](https://git.io/streak-stat" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sridharchinthaparthi&show_icons=true&theme=radical&locale=en&layout=compact&hide_border=true" alt="Top Languages" />
-</p>
+| Focus area | What that looks like |
+|---|---|
+| **Python & Programming** | Core Python, OOP, functions, recursion, file handling and problem solving |
+| **Data Analytics** | NumPy, Pandas, data cleaning, EDA, feature engineering and reporting |
+| **Statistics & Visualization** | Descriptive statistics, hypothesis testing, Matplotlib, Seaborn and Plotly |
+| **Machine Learning** | Model building, evaluation, predictive analytics and Scikit-learn |
+| **Generative AI** | LLM concepts, AI workflows and applied experimentation |
+| **Databases & BI** | SQL, MySQL, PostgreSQL, Power BI and Tableau |
+| **Teaching & Mentoring** | Hands-on curriculum, practical exercises, projects and interview preparation |
+| **Entrepreneurship** | Brand building, product thinking, digital presence and customer experience |
 
 ---
 
-## 📈 Contribution Graph
+## ⚙️ Technology toolbox
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sridharchinthaparthi&theme=react-dark&hide_border=true&area=true" alt="Contribution Graph" />
-</p>
+**Languages & databases**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+
+**Data, analytics & machine learning**
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?style=flat-square)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+
+**Tools & platforms**
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 ---
 
-<p align="center">
-  <i>💡 "Turning data into insights, and insights into impact."</i>
-</p>
+## 🚀 Selected work & projects
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer" />
-</p>
+A few areas that represent the kind of things I build and explore. Visit my repositories for source code and project details.
+
+### 📦 SmartEDA — Python package
+
+A Python package published on PyPI to help automate exploratory data analysis workflows.
+
+[![PyPI](https://img.shields.io/pypi/v/smarteda?style=flat-square&logo=pypi&logoColor=white)](https://pypi.org/project/smarteda/)
+[![Python](https://img.shields.io/badge/Python-Package-3776AB?style=flat-square&logo=python&logoColor=white)](https://pypi.org/project/smarteda/)
+
+### 🧠 Explainable AI for employability prediction — project in development
+
+An applied multimodal machine learning project exploring employability prediction using technical-skill and engagement indicators, model explainability, and personalized upskilling recommendations.
+
+### 🧪 Learning & developer tools
+
+Python practice resources, Git and Linux references, SQL exercises, quizzes and other practical learning tools.
+
+### 📊 Data analytics & machine learning
+
+Hands-on work with data preparation, exploratory analysis, visualization, statistical reasoning and predictive modeling.
+
+[![Explore repositories](https://img.shields.io/badge/Explore-All%20Repositories-181717?style=for-the-badge&logo=github)](https://github.com/sridharchinthaparthi?tab=repositories)
+
+---
+
+## 🧑‍🏫 Training, teaching & mentorship
+
+I enjoy helping learners move from memorizing syntax to understanding how technology is used in practical situations.
+
+Topics I work with:
+
+- Python fundamentals, OOP, functions, recursion and file handling
+- NumPy, Pandas and real-world data analysis
+- SQL querying and database concepts
+- Statistics, data visualization and exploratory analysis
+- Machine learning fundamentals and model evaluation
+- Project guidance, technical interview preparation and problem solving
+
+I value **clear explanations, hands-on practice, realistic datasets and learning by building**.
+
+---
+
+## 🏷️ Entrepreneurship — Founder of Bravadian
+
+Outside technology and training, I'm building **[Bravadian](https://bravadian.in)** — an Indian-inspired clothing brand built around the idea **“Brave Indian.”**
+
+Bravadian is my journey into entrepreneurship: taking an idea from identity and design to products, digital presence, customer experience and brand building.
+
+[![Visit Bravadian](https://img.shields.io/badge/BRAVADIAN-Brave%20Indian-CC0000?style=for-the-badge)](https://bravadian.in)
+
+---
+
+## 📊 GitHub at a glance
+
+<div align="center">
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sridharchinthaparthi&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=sridharchinthaparthi&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sridharchinthaparthi&layout=compact&theme=tokyonight&hide_border=true)
+
+![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=sridharchinthaparthi&theme=tokyo-night&hide_border=true)
+
+</div>
+
+---
+
+## 🤝 Let's connect
+
+I'm open to meaningful conversations around **Python, data analytics, AI/ML, technical training, open-source projects, and entrepreneurship**.
+
+- 🌐 **Portfolio:** [sridharchinthaparthi.github.io](https://sridharchinthaparthi.github.io/)
+- 💻 **GitHub:** [@sridharchinthaparthi](https://github.com/sridharchinthaparthi)
+- 💼 **LinkedIn:** [Chinthaparthi Sridhar](https://www.linkedin.com/in/c-sridhar/)
+- 📸 **Instagram:** [@sridhar_chinthaparthi](https://www.instagram.com/sridhar_chinthaparthi/)
+- 👕 **Bravadian:** [bravadian.in](https://bravadian.in)
+- ✉️ **Email:** [sridhar.chinthaparthi@gmail.com](mailto:sridhar.chinthaparthi@gmail.com)
+
+---
+
+<div align="center">
+
+### Build. Teach. Experiment. Create.
+
+*“Turning ideas into things people can learn from, use, and remember.”*
+
+</div>
